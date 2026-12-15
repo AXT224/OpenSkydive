@@ -1,7 +1,11 @@
 from .base import ModelRequest, ModelResponse
 from .ollama import OllamaProvider
 from .openai_compatible import OpenAICompatibleProvider
-from .router import ModelRouter
+from .router import (
+    ModelRouter,
+    ProviderStats,
+    AllProvidersFailed,
+)
 
 __all__ = [
     "ModelRequest",
@@ -9,4 +13,6 @@ __all__ = [
     "OllamaProvider",
     "OpenAICompatibleProvider",
     "ModelRouter",
+    "ProviderStats",
+    "AllProvidersFailed",
 ]
