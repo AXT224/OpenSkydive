@@ -1,0 +1,1 @@
+"""OpenSkydive agent core."""

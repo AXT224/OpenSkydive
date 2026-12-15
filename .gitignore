@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+target/
+.DS_Store
+*.log
+references/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
